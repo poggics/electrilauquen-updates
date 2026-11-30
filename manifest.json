@@ -1,11 +1,15 @@
 {
     "app":  "ElectriLauquen",
-    "version":  "1.1.36",
+    "version":  "1.1.37",
     "channel":  "stable",
-    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.36/Electrilauquen-1.1.36.zip",
-    "sha256":  "9615bcd9a86074764cb548b32b93b4354111811af5793816bd8a0c134748020e",
-    "notes":  "## Inicio\r\n- Desde el último día de cada mes hasta el 10 del siguiente aparece arriba, al lado de \"Depositar hoy\", el botón \"Llegó el resumen de noviembre\" (con el mes que termina). Abre un PDF con cómo fue el mes, que se puede imprimir o guardar.\r\n- El resumen trae, comparado con el mes anterior, la venta, la ganancia, el margen, las ventas y el ticket promedio. También la venta día por día, por semana, por día de la semana y por hora, los medios de pago, los comprobantes, los productos, categorías y marcas que más vendieron, los clientes, las compras a proveedores, lo que queda por cobrar, el stock que no se movió y una cuenta previa del IVA del mes.",
+    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.37/Electrilauquen-1.1.37.zip",
+    "sha256":  "a77ff9d5ec85317f63fa38bc049a6b4325fdaecd8b7c22eb15748049d0922739",
+    "notes":  "## Historial de ventas\r\n- En el detalle de una factura está el botón \"Hacer remito\". Arma el remito con los mismos productos, cantidades y precios de la factura y lo abre para imprimir, sin cargar todo de nuevo en Nueva venta. Si hubo una devolución, lleva solo lo que el cliente se llevó.\r\n- El remito queda unido a la factura: en la lista, la factura dice \"Remito\" con su número y el remito dice de qué factura salió. Una vez hecho, el botón pasa a \"Ver remito\".\r\n- Como todo remito, no descuenta stock ni suma a lo vendido.\r\n\r\n## Nueva venta\r\n- \"Buscar presup./remito\" ya no muestra los remitos hechos desde una factura, así no se factura dos veces la misma venta.",
     "notes_history":  [
+                          {
+                              "version":  "1.1.37",
+                              "notes":  "## Historial de ventas\r\n- En el detalle de una factura está el botón \"Hacer remito\". Arma el remito con los mismos productos, cantidades y precios de la factura y lo abre para imprimir, sin cargar todo de nuevo en Nueva venta. Si hubo una devolución, lleva solo lo que el cliente se llevó.\r\n- El remito queda unido a la factura: en la lista, la factura dice \"Remito\" con su número y el remito dice de qué factura salió. Una vez hecho, el botón pasa a \"Ver remito\".\r\n- Como todo remito, no descuenta stock ni suma a lo vendido.\r\n\r\n## Nueva venta\r\n- \"Buscar presup./remito\" ya no muestra los remitos hechos desde una factura, así no se factura dos veces la misma venta."
+                          },
                           {
                               "version":  "1.1.36",
                               "notes":  "## Inicio\r\n- Desde el último día de cada mes hasta el 10 del siguiente aparece arriba, al lado de \"Depositar hoy\", el botón \"Llegó el resumen de noviembre\" (con el mes que termina). Abre un PDF con cómo fue el mes, que se puede imprimir o guardar.\r\n- El resumen trae, comparado con el mes anterior, la venta, la ganancia, el margen, las ventas y el ticket promedio. También la venta día por día, por semana, por día de la semana y por hora, los medios de pago, los comprobantes, los productos, categorías y marcas que más vendieron, los clientes, las compras a proveedores, lo que queda por cobrar, el stock que no se movió y una cuenta previa del IVA del mes."
