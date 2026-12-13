@@ -1,11 +1,15 @@
 {
     "app":  "ElectriLauquen",
-    "version":  "1.1.39",
+    "version":  "1.1.40",
     "channel":  "stable",
-    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.39/Electrilauquen-1.1.39.zip",
-    "sha256":  "c830114466ab5d6d9069ac98380a411e5471f4afce9f6c12f925e0c241ed8a15",
-    "notes":  "## Lista de precios\r\n- Al abrir de nuevo un aviso de Inicio, la lista ya no queda en \"Cargando productos…\".",
+    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.40/Electrilauquen-1.1.40.zip",
+    "sha256":  "6efc4d8b7ae91523fb9d7c3b9c378d23987f7a8c11e428812a01133117c1ca51",
+    "notes":  "## Asistente\r\n- El asistente ahora es un técnico para las dudas del mostrador: electricidad, plomería, gas y cualquier otro rubro. También sigue respondiendo cómo se usa el programa y consulta los datos del negocio (stock, precios, ventas, compras).\r\n- Ya no cambia nada del programa: no toca precios, stock ni productos, y no arma listas para Nueva Venta, planillas de Excel ni pedidos a proveedores. Si le pedís una lista de materiales, la da como tabla para cargarla a mano.\r\n- Ya no busca en internet. Si querés que lea una página, pegale el enlace en la pregunta.\r\n- Se le pueden seguir adjuntando fotos, PDF y planillas.\r\n- Así cada consulta gasta menos.\r\n\r\n## Configuración\r\n- En Asistente IA ya no están \"Permitir búsquedas en internet\", \"Permitir cambios en la base\" ni \"Lo que recuerda de cada proveedor\".",
     "notes_history":  [
+                          {
+                              "version":  "1.1.40",
+                              "notes":  "## Asistente\r\n- El asistente ahora es un técnico para las dudas del mostrador: electricidad, plomería, gas y cualquier otro rubro. También sigue respondiendo cómo se usa el programa y consulta los datos del negocio (stock, precios, ventas, compras).\r\n- Ya no cambia nada del programa: no toca precios, stock ni productos, y no arma listas para Nueva Venta, planillas de Excel ni pedidos a proveedores. Si le pedís una lista de materiales, la da como tabla para cargarla a mano.\r\n- Ya no busca en internet. Si querés que lea una página, pegale el enlace en la pregunta.\r\n- Se le pueden seguir adjuntando fotos, PDF y planillas.\r\n- Así cada consulta gasta menos.\r\n\r\n## Configuración\r\n- En Asistente IA ya no están \"Permitir búsquedas en internet\", \"Permitir cambios en la base\" ni \"Lo que recuerda de cada proveedor\"."
+                          },
                           {
                               "version":  "1.1.39",
                               "notes":  "## Lista de precios\r\n- Al abrir de nuevo un aviso de Inicio, la lista ya no queda en \"Cargando productos…\"."
