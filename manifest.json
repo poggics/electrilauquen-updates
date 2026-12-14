@@ -1,11 +1,15 @@
 {
     "app":  "ElectriLauquen",
-    "version":  "1.1.41",
+    "version":  "1.1.42",
     "channel":  "stable",
-    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.41/Electrilauquen-1.1.41.zip",
-    "sha256":  "f627d5d7b7f129834381b7b23d88bbaae32ee75364b019f0d4403bf6d9fb24b2",
-    "notes":  "## Compras\r\n- \"Elegir archivo\" vuelve a abrir la ventana para elegir la factura. Ahora es la ventana de Windows de siempre y la próxima vez abre en la misma carpeta.\r\n\r\n## En todo el programa\r\n- Lo mismo vale para los otros lugares donde se elige un archivo: la lista de precios del proveedor, los adjuntos del asistente, el certificado de ARCA, el logo del negocio y la importación de la lista de precios.",
+    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.42/Electrilauquen-1.1.42.zip",
+    "sha256":  "42b5b75cbae14b3d79845f2f68888aa6fa7cdcc385c83f2f11ea86c956667bda",
+    "notes":  "## Compras\r\n- El calendario para elegir una fecha ya no queda tapado ni cortado abajo. Si abajo no entra, se abre hacia arriba. Pasaba sobre todo con la fecha de pago de una compra.\r\n\r\n## En todo el programa\r\n- Lo mismo vale para cualquier otra fecha que quede cerca del borde de abajo.",
     "notes_history":  [
+                          {
+                              "version":  "1.1.42",
+                              "notes":  "## Compras\r\n- El calendario para elegir una fecha ya no queda tapado ni cortado abajo. Si abajo no entra, se abre hacia arriba. Pasaba sobre todo con la fecha de pago de una compra.\r\n\r\n## En todo el programa\r\n- Lo mismo vale para cualquier otra fecha que quede cerca del borde de abajo."
+                          },
                           {
                               "version":  "1.1.41",
                               "notes":  "## Compras\r\n- \"Elegir archivo\" vuelve a abrir la ventana para elegir la factura. Ahora es la ventana de Windows de siempre y la próxima vez abre en la misma carpeta.\r\n\r\n## En todo el programa\r\n- Lo mismo vale para los otros lugares donde se elige un archivo: la lista de precios del proveedor, los adjuntos del asistente, el certificado de ARCA, el logo del negocio y la importación de la lista de precios."
