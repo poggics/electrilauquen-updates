@@ -1,11 +1,15 @@
 {
     "app":  "ElectriLauquen",
-    "version":  "1.1.42",
+    "version":  "1.1.43",
     "channel":  "stable",
-    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.42/Electrilauquen-1.1.42.zip",
-    "sha256":  "42b5b75cbae14b3d79845f2f68888aa6fa7cdcc385c83f2f11ea86c956667bda",
-    "notes":  "## Compras\r\n- El calendario para elegir una fecha ya no queda tapado ni cortado abajo. Si abajo no entra, se abre hacia arriba. Pasaba sobre todo con la fecha de pago de una compra.\r\n\r\n## En todo el programa\r\n- Lo mismo vale para cualquier otra fecha que quede cerca del borde de abajo.",
+    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.43/Electrilauquen-1.1.43.zip",
+    "sha256":  "1d7626a4de70fa9c2816a8520ad893586c4cfe27f4023a1c4d97ab8e5c689ac5",
+    "notes":  "## Compras\r\n- La ventana de editar compra entra entera en la pantalla, sin scroll. \"En tu lista de proveedores\" va al lado de la palabra Proveedor, \"Total\" al lado de su casilla y la factura guardada en el mismo renglón que \"Elegir archivo\".\r\n- Las facturas que son foto se ven en el visor del programa, como los PDF, y se pueden imprimir. Ya no se abre además el navegador.",
     "notes_history":  [
+                          {
+                              "version":  "1.1.43",
+                              "notes":  "## Compras\r\n- La ventana de editar compra entra entera en la pantalla, sin scroll. \"En tu lista de proveedores\" va al lado de la palabra Proveedor, \"Total\" al lado de su casilla y la factura guardada en el mismo renglón que \"Elegir archivo\".\r\n- Las facturas que son foto se ven en el visor del programa, como los PDF, y se pueden imprimir. Ya no se abre además el navegador."
+                          },
                           {
                               "version":  "1.1.42",
                               "notes":  "## Compras\r\n- El calendario para elegir una fecha ya no queda tapado ni cortado abajo. Si abajo no entra, se abre hacia arriba. Pasaba sobre todo con la fecha de pago de una compra.\r\n\r\n## En todo el programa\r\n- Lo mismo vale para cualquier otra fecha que quede cerca del borde de abajo."
