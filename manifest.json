@@ -1,11 +1,15 @@
 {
     "app":  "ElectriLauquen",
-    "version":  "1.1.43",
+    "version":  "1.1.44",
     "channel":  "stable",
-    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.43/Electrilauquen-1.1.43.zip",
-    "sha256":  "1d7626a4de70fa9c2816a8520ad893586c4cfe27f4023a1c4d97ab8e5c689ac5",
-    "notes":  "## Compras\r\n- La ventana de editar compra entra entera en la pantalla, sin scroll. \"En tu lista de proveedores\" va al lado de la palabra Proveedor, \"Total\" al lado de su casilla y la factura guardada en el mismo renglón que \"Elegir archivo\".\r\n- Las facturas que son foto se ven en el visor del programa, como los PDF, y se pueden imprimir. Ya no se abre además el navegador.",
+    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.44/Electrilauquen-1.1.44.zip",
+    "sha256":  "15e9f877dc7a1c73325ce58f14a807b711cf1759e739a317ddd11aab36824240",
+    "notes":  "## Inicio\r\n- Los avisos de stock tienen su propio cuadro, en el medio, entre Para atender y las últimas ventas.\r\n- En el cuadro de Stock, \"Ver productos sin stock\" abre una lista en PDF con todos los productos que no tienen stock, por marca y proveedor, con los datos de su ficha. Se arma en el momento y no queda guardada.\r\n- El botón de los avisos de poco stock ahora dice \"Ocultar aviso\": oculta el aviso, no el producto.\r\n- Si ARCA está en modo prueba, Para atender lo avisa primero, porque las facturas no tienen valor fiscal.\r\n- Cuando no hay nada para atender, el cuadro dice \"Todo en orden\".\r\n- Con el programa abierto se buscan actualizaciones cada media hora. Si hay una versión nueva aparece en Para atender, sin interrumpir lo que se está haciendo. Tocala para ver qué cambió e instalarla.\r\n\r\n## Lista de precios\r\n- La ficha de un producto muestra su foto de la tienda online, abajo de Stock. Si tiene más de una, dice cuántas. Tocala para verlas todas en grande.\r\n- Las fotos se siguen cargando en la administración de la tienda. Sin internet, o si el producto no tiene fotos, la ficha queda como siempre.",
     "notes_history":  [
+                          {
+                              "version":  "1.1.44",
+                              "notes":  "## Inicio\r\n- Los avisos de stock tienen su propio cuadro, en el medio, entre Para atender y las últimas ventas.\r\n- En el cuadro de Stock, \"Ver productos sin stock\" abre una lista en PDF con todos los productos que no tienen stock, por marca y proveedor, con los datos de su ficha. Se arma en el momento y no queda guardada.\r\n- El botón de los avisos de poco stock ahora dice \"Ocultar aviso\": oculta el aviso, no el producto.\r\n- Si ARCA está en modo prueba, Para atender lo avisa primero, porque las facturas no tienen valor fiscal.\r\n- Cuando no hay nada para atender, el cuadro dice \"Todo en orden\".\r\n- Con el programa abierto se buscan actualizaciones cada media hora. Si hay una versión nueva aparece en Para atender, sin interrumpir lo que se está haciendo. Tocala para ver qué cambió e instalarla.\r\n\r\n## Lista de precios\r\n- La ficha de un producto muestra su foto de la tienda online, abajo de Stock. Si tiene más de una, dice cuántas. Tocala para verlas todas en grande.\r\n- Las fotos se siguen cargando en la administración de la tienda. Sin internet, o si el producto no tiene fotos, la ficha queda como siempre."
+                          },
                           {
                               "version":  "1.1.43",
                               "notes":  "## Compras\r\n- La ventana de editar compra entra entera en la pantalla, sin scroll. \"En tu lista de proveedores\" va al lado de la palabra Proveedor, \"Total\" al lado de su casilla y la factura guardada en el mismo renglón que \"Elegir archivo\".\r\n- Las facturas que son foto se ven en el visor del programa, como los PDF, y se pueden imprimir. Ya no se abre además el navegador."
