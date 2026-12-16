@@ -1,11 +1,15 @@
 {
     "app":  "ElectriLauquen",
-    "version":  "1.1.44",
+    "version":  "1.1.45",
     "channel":  "stable",
-    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.44/Electrilauquen-1.1.44.zip",
-    "sha256":  "15e9f877dc7a1c73325ce58f14a807b711cf1759e739a317ddd11aab36824240",
-    "notes":  "## Inicio\r\n- Los avisos de stock tienen su propio cuadro, en el medio, entre Para atender y las últimas ventas.\r\n- En el cuadro de Stock, \"Ver productos sin stock\" abre una lista en PDF con todos los productos que no tienen stock, por marca y proveedor, con los datos de su ficha. Se arma en el momento y no queda guardada.\r\n- El botón de los avisos de poco stock ahora dice \"Ocultar aviso\": oculta el aviso, no el producto.\r\n- Si ARCA está en modo prueba, Para atender lo avisa primero, porque las facturas no tienen valor fiscal.\r\n- Cuando no hay nada para atender, el cuadro dice \"Todo en orden\".\r\n- Con el programa abierto se buscan actualizaciones cada media hora. Si hay una versión nueva aparece en Para atender, sin interrumpir lo que se está haciendo. Tocala para ver qué cambió e instalarla.\r\n\r\n## Lista de precios\r\n- La ficha de un producto muestra su foto de la tienda online, abajo de Stock. Si tiene más de una, dice cuántas. Tocala para verlas todas en grande.\r\n- Las fotos se siguen cargando en la administración de la tienda. Sin internet, o si el producto no tiene fotos, la ficha queda como siempre.",
+    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v1.1.45/Electrilauquen-1.1.45.zip",
+    "sha256":  "ccdede958d99314901c79ab7b695bef74781ca87461de8c86e2c3e1d148d8008",
+    "notes":  "## Comprobantes\r\n- Si el nombre del cliente es largo, en la factura, el presupuesto o la nota de crédito pasa a un segundo renglón y ya no se mezcla con la condición fiscal.\r\n- El domicilio largo también sigue en el renglón de abajo sin cortar palabras por la mitad.\r\n- Los comprobantes hechos antes de esta versión se siguen viendo igual que cuando se hicieron.",
     "notes_history":  [
+                          {
+                              "version":  "1.1.45",
+                              "notes":  "## Comprobantes\r\n- Si el nombre del cliente es largo, en la factura, el presupuesto o la nota de crédito pasa a un segundo renglón y ya no se mezcla con la condición fiscal.\r\n- El domicilio largo también sigue en el renglón de abajo sin cortar palabras por la mitad.\r\n- Los comprobantes hechos antes de esta versión se siguen viendo igual que cuando se hicieron."
+                          },
                           {
                               "version":  "1.1.44",
                               "notes":  "## Inicio\r\n- Los avisos de stock tienen su propio cuadro, en el medio, entre Para atender y las últimas ventas.\r\n- En el cuadro de Stock, \"Ver productos sin stock\" abre una lista en PDF con todos los productos que no tienen stock, por marca y proveedor, con los datos de su ficha. Se arma en el momento y no queda guardada.\r\n- El botón de los avisos de poco stock ahora dice \"Ocultar aviso\": oculta el aviso, no el producto.\r\n- Si ARCA está en modo prueba, Para atender lo avisa primero, porque las facturas no tienen valor fiscal.\r\n- Cuando no hay nada para atender, el cuadro dice \"Todo en orden\".\r\n- Con el programa abierto se buscan actualizaciones cada media hora. Si hay una versión nueva aparece en Para atender, sin interrumpir lo que se está haciendo. Tocala para ver qué cambió e instalarla.\r\n\r\n## Lista de precios\r\n- La ficha de un producto muestra su foto de la tienda online, abajo de Stock. Si tiene más de una, dice cuántas. Tocala para verlas todas en grande.\r\n- Las fotos se siguen cargando en la administración de la tienda. Sin internet, o si el producto no tiene fotos, la ficha queda como siempre."
