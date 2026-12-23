@@ -1,11 +1,15 @@
 {
     "app":  "ElectriLauquen",
-    "version":  "2.0.2",
+    "version":  "2.0.3",
     "channel":  "stable",
-    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v2.0.2/Electrilauquen-2.0.2.zip",
-    "sha256":  "f8096c7e15e0af4cf40ee386fee36a11059484fdba48f2d2b3bf4025cedd9f3b",
-    "notes":  "## Nueva venta\r\n- El subtotal, el redondeo y el IVA pasaron abajo a la izquierda, en gris, para que no distraigan del Total.",
+    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v2.0.3/Electrilauquen-2.0.3.zip",
+    "sha256":  "bd0b2108e787b923adadb64efe0e49b91bce010ed6fa2ba794c4fb4bca26c4f7",
+    "notes":  "## Todas las pantallas\r\n- Al mover el mouse apretado ya no se pinta media pantalla. Para copiar un dato, apretá sobre su texto y se marca solo ese.\r\n- Si arrastrabas un texto marcado hasta un campo, podía cambiar la cantidad o el precio. Ya no pasa.",
     "notes_history":  [
+                          {
+                              "version":  "2.0.3",
+                              "notes":  "## Todas las pantallas\r\n- Al mover el mouse apretado ya no se pinta media pantalla. Para copiar un dato, apretá sobre su texto y se marca solo ese.\r\n- Si arrastrabas un texto marcado hasta un campo, podía cambiar la cantidad o el precio. Ya no pasa."
+                          },
                           {
                               "version":  "2.0.2",
                               "notes":  "## Nueva venta\r\n- El subtotal, el redondeo y el IVA pasaron abajo a la izquierda, en gris, para que no distraigan del Total."
