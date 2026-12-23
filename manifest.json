@@ -1,11 +1,15 @@
 {
     "app":  "ElectriLauquen",
-    "version":  "2.0.1",
+    "version":  "2.0.2",
     "channel":  "stable",
-    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v2.0.1/Electrilauquen-2.0.1.zip",
-    "sha256":  "1ac201e0acde941480b0cc7c385c818ee6acb8913f6d5502cd7cbf0ab50fdc41",
-    "notes":  "## Nueva venta\r\n- Si un presupuesto ya tiene factura, pregunta antes de cargarlo o de facturarlo otra vez. Dice qué factura es, de qué día y por cuánto.\r\n\r\n## PDF de los comprobantes\r\n- El aviso de que se emitió va debajo del título y ya no tapa la factura.\r\n- Original y Duplicado se eligen con dos botones arriba.\r\n- El zoom tiene Hoja entera y Todo el ancho escritos.\r\n- Al imprimir, las copias se cambian con − y +.\r\n- Si un PDF no se puede armar, hay un botón para probar de nuevo.\r\n\r\n## Lista de precios\r\n- Fijar precio es más chica, dice de qué producto es y cuánto te queda por unidad. Si el precio es menos de lo que cuesta, lo avisa en rojo.\r\n- Al cerrar un producto con cambios sin guardar, dice cuáles faltan.\r\n\r\n## Todas las pantallas\r\n- Las preguntas antes de borrar, cerrar o cambiar algo son más cortas.\r\n\r\n## Si venís de la 1.1.45\r\n- Cambiaron casi todas las pantallas. En Inicio hay un aviso para ver las fotos de antes y ahora.",
+    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v2.0.2/Electrilauquen-2.0.2.zip",
+    "sha256":  "f8096c7e15e0af4cf40ee386fee36a11059484fdba48f2d2b3bf4025cedd9f3b",
+    "notes":  "## Nueva venta\r\n- El subtotal, el redondeo y el IVA pasaron abajo a la izquierda, en gris, para que no distraigan del Total.",
     "notes_history":  [
+                          {
+                              "version":  "2.0.2",
+                              "notes":  "## Nueva venta\r\n- El subtotal, el redondeo y el IVA pasaron abajo a la izquierda, en gris, para que no distraigan del Total."
+                          },
                           {
                               "version":  "2.0.1",
                               "notes":  "## Nueva venta\r\n- Si un presupuesto ya tiene factura, pregunta antes de cargarlo o de facturarlo otra vez. Dice qué factura es, de qué día y por cuánto.\r\n\r\n## PDF de los comprobantes\r\n- El aviso de que se emitió va debajo del título y ya no tapa la factura.\r\n- Original y Duplicado se eligen con dos botones arriba.\r\n- El zoom tiene Hoja entera y Todo el ancho escritos.\r\n- Al imprimir, las copias se cambian con − y +.\r\n- Si un PDF no se puede armar, hay un botón para probar de nuevo.\r\n\r\n## Lista de precios\r\n- Fijar precio es más chica, dice de qué producto es y cuánto te queda por unidad. Si el precio es menos de lo que cuesta, lo avisa en rojo.\r\n- Al cerrar un producto con cambios sin guardar, dice cuáles faltan.\r\n\r\n## Todas las pantallas\r\n- Las preguntas antes de borrar, cerrar o cambiar algo son más cortas.\r\n\r\n## Si venís de la 1.1.45\r\n- Cambiaron casi todas las pantallas. En Inicio hay un aviso para ver las fotos de antes y ahora."
