@@ -1,11 +1,15 @@
 {
     "app":  "ElectriLauquen",
-    "version":  "2.0.3",
+    "version":  "2.0.4",
     "channel":  "stable",
-    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v2.0.3/Electrilauquen-2.0.3.zip",
-    "sha256":  "bd0b2108e787b923adadb64efe0e49b91bce010ed6fa2ba794c4fb4bca26c4f7",
-    "notes":  "## Todas las pantallas\r\n- Al mover el mouse apretado ya no se pinta media pantalla. Para copiar un dato, apretá sobre su texto y se marca solo ese.\r\n- Si arrastrabas un texto marcado hasta un campo, podía cambiar la cantidad o el precio. Ya no pasa.",
+    "package_url":  "https://github.com/poggics/electrilauquen-updates/releases/download/v2.0.4/Electrilauquen-2.0.4.zip",
+    "sha256":  "69fecc0acbb7b1986aae003372f08af2c7823ee2d1f31b999bc748fbf436be48",
+    "notes":  "## Asistente\r\n- Usa Claude Sonnet 5.6, más nuevo y al mismo precio por uso. Si tenías elegido Sonnet 5.5, cambia solo. Haiku sigue igual.\r\n- Si una respuesta se corta mientras busca un dato, prueba otra vez. Si tampoco sale, avisa y podés seguir en la misma conversación.\r\n\r\n## Configuración\r\n- El gasto del Asistente IA se calcula con los precios actuales. Lo que ya estaba sumado no cambia.",
     "notes_history":  [
+                          {
+                              "version":  "2.0.4",
+                              "notes":  "## Asistente\r\n- Usa Claude Sonnet 5.6, más nuevo y al mismo precio por uso. Si tenías elegido Sonnet 5.5, cambia solo. Haiku sigue igual.\r\n- Si una respuesta se corta mientras busca un dato, prueba otra vez. Si tampoco sale, avisa y podés seguir en la misma conversación.\r\n\r\n## Configuración\r\n- El gasto del Asistente IA se calcula con los precios actuales. Lo que ya estaba sumado no cambia."
+                          },
                           {
                               "version":  "2.0.3",
                               "notes":  "## Todas las pantallas\r\n- Al mover el mouse apretado ya no se pinta media pantalla. Para copiar un dato, apretá sobre su texto y se marca solo ese.\r\n- Si arrastrabas un texto marcado hasta un campo, podía cambiar la cantidad o el precio. Ya no pasa."
